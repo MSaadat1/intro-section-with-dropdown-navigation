@@ -26,15 +26,15 @@ Users should be able to:
 
 ### Screenshot
 
-![](./screenshots/desktop.png)
-![](./screenshots/desktop-active.png)
-![](./screenshots/mobile.png)
-![](./screenshots/mobile-open.png)
-![](./screenshots/mobile-active.png)
+![](./react-app/public/screenshots/desktop.png)
+![](./react-app/public/screenshots/desktop-active.png)
+![](./react-app/public/screenshots/mobile.png)
+![](./react-app/public/screenshots/mobile-open.png)
+![](./react-app/public/screenshots/mobile-active.png)
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
+- Solution URL: [Add solution URL here](https://github.com/MSaadat1/intro-section-with-dropdown-navigation)
 - Live Site URL: [Add live site URL here](https://your-live-site-url.com)
 
 ## My process
