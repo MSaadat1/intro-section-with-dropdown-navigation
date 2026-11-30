@@ -34,8 +34,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://github.com/MSaadat1/intro-section-with-dropdown-navigation)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Solution URL](https://github.com/MSaadat1/intro-section-with-dropdown-navigation)
+- Live Site URL: [Live URL](https://msaadat1.github.io/intro-section-with-dropdown-navigation/)
 
 ## My process
 

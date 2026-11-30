@@ -26,7 +26,10 @@ function App() {
       <nav className="navbar">
         <div className="logo-navlist">
           <div className="logo">
-            <img src="/images/logo.svg" alt="logo" />
+            <img
+              src={`${import.meta.env.BASE_URL}images/logo.svg`}
+              alt="logo"
+            />
           </div>
           <div className="navlists">
             <Novelists
@@ -44,7 +47,9 @@ function App() {
         <button className="menu-btn" onClick={handleOpen}>
           <img
             src={
-              isOpen ? "/images/icon-close-menu.svg" : "/images/icon-menu.svg"
+              isOpen
+                ? `${import.meta.env.BASE_URL}images/icon-close-menu.svg`
+                : `${import.meta.env.BASE_URL}images/icon-menu.svg`
             }
             alt="menu-icon"
           />
@@ -80,16 +85,16 @@ function App() {
                 </div>
                 <div className="itemLists">
                   <ul>
-                    <li key={item.id}>
+                    <li key={`${item.id}-data`}>
                       <img src={item.imageData} alt="Data analyst" />
                     </li>
-                    <li key={item.id}>
+                    <li key={`${item.id}-audio`}>
                       <img src={item.imageAudio} alt="Audio recording" />
                     </li>
-                    <li key={item.id}>
+                    <li key={`${item.id}-meet`}>
                       <img src={item.imageMeet} alt="Online meeting" />
                     </li>
-                    <li key={item.id}>
+                    <li key={`${item.id}-maker`}>
                       <img src={item.imageMaker} alt="Content maker" />
                     </li>
                   </ul>
@@ -99,7 +104,17 @@ function App() {
           })}
         </div>
         <div className="main-image">
-          <img src="./images/image-hero-desktop.png" alt="Hero image" />
+          <picture>
+            <source
+              media="(max-width: 600px)"
+              srcSet={`${import.meta.env.BASE_URL}images/image-hero-mobile.png`}
+            />
+            <img
+              src={`${import.meta.env.BASE_URL}images/image-hero-desktop.png`}
+              alt="Hero image"
+            />
+          </picture>
+          {/* <img src="./images/image-hero-desktop.png" alt="Hero image" /> */}
         </div>
       </section>
       <footer className="attribution">

@@ -15,8 +15,8 @@ export function Novelists({
             <img
               src={
                 active
-                  ? "/images/icon-arrow-up.svg"
-                  : "/images/icon-arrow-down.svg"
+                  ? `${import.meta.env.BASE_URL}images/icon-arrow-up.svg`
+                  : `${import.meta.env.BASE_URL}images/icon-arrow-down.svg`
               }
               alt="icon-arrow"
             />
@@ -38,8 +38,8 @@ export function Novelists({
             <img
               src={
                 activeCompany
-                  ? "/images/icon-arrow-up.svg"
-                  : "/images/icon-arrow-down.svg"
+                  ? `${import.meta.env.BASE_URL}images/icon-arrow-up.svg`
+                  : `${import.meta.env.BASE_URL}images/icon-arrow-down.svg`
               }
               alt="icon-arrow"
             />
