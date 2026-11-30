@@ -1,0 +1,265 @@
+.main-page {
+  max-width: 1440px;
+  width: 100%;
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 10px;
+  margin: auto;
+  background-color: whitesmoke;
+}
+
+.navbar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-navlist {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.navUl {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+.navlists {
+  list-style: none;
+  cursor: pointer;
+  position: relative;
+}
+
+.li-btn {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.login-register {
+  display: flex;
+  gap: 20px;
+}
+
+.login-btn {
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.register-btn {
+  background-color: transparent;
+  border: 1px solid grey;
+  padding: 10px 15px;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+.menu-btn {
+  display: none;
+}
+
+.main {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding: 0px 100px;
+}
+
+.main-image {
+  width: 50%;
+}
+
+.main-details {
+  width: 50%;
+}
+
+.details {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.main-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.main-header {
+  margin-bottom: 0px;
+  font-size: 60px;
+}
+
+.main-subheader {
+  margin-top: 0px;
+  font-size: 60px;
+}
+
+.itemInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.main-para {
+  text-align: justify;
+}
+
+.main-btn {
+  padding: 10px 15px;
+  color: whitesmoke;
+  background-color: black;
+  border: none;
+  border-radius: 15px;
+}
+
+.main-btn:hover {
+  background-color: white;
+  color: black;
+  border: 1px solid grey;
+}
+
+.itemLists ul {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  list-style: none;
+  padding: 0px;
+}
+
+.itemLists ul li {
+  width: 80px;
+}
+
+.itemLists ul li img {
+  width: 100%;
+}
+
+.attribution {
+  text-align: center;
+}
+
+.activeList {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  gap: 10px;
+  background-color: white;
+  margin-top: 10px;
+  left: 0px;
+}
+.company-activeList {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  gap: 10px;
+  background-color: white;
+  margin-top: 10px;
+}
+.activeList-items {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+}
+.menu-lists,
+.overlay {
+  display: none;
+}
+@media screen and (max-width: 700px) {
+  .navlists,
+  .login-register {
+    display: none;
+  }
+  .menu-btn {
+    display: flex;
+    border: none;
+    background-color: transparent;
+    z-index: 1000;
+  }
+  .main {
+    flex-direction: column-reverse;
+    padding: 0px;
+  }
+  .main-page {
+    gap: 0;
+  }
+  .main-image {
+    width: 100%;
+    margin-top: 40px;
+  }
+  .main-details {
+    width: 100%;
+  }
+  .itemInfo {
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+  }
+  .itemLists ul {
+    justify-content: center;
+    align-items: center;
+  }
+  .main-subheader {
+    margin-bottom: 0px;
+  }
+  .main-para {
+    text-align: center;
+  }
+  .menu-lists {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    z-index: 100;
+    background-color: whitesmoke;
+    right: 0;
+    height: 100vh;
+    box-sizing: border-box;
+    width: 50%;
+    padding: 20px;
+  }
+  .navUl {
+    flex-direction: column;
+    list-style: none;
+    padding: 0px;
+  }
+  .menu-register {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    z-index: 1000;
+    margin-top: 20px;
+  }
+  .activeList {
+    position: relative;
+    right: 0px;
+    background-color: transparent;
+  }
+  .company-activeList {
+    position: relative;
+    background-color: transparent;
+  }
+  .overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 10;
+  }
+}
